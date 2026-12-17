@@ -16,6 +16,6 @@ This repository is the public home of the project. The site's code is private, s
 
 ## Reporting a problem
 
-Open an issue and say what you expected, what happened instead, and what device and browser you were on. A screenshot helps a lot.
+Open an issue and pick **Bug report** or **Feature request**. Say what you expected, what happened instead, and what device and browser you were on. A screenshot helps a lot.
 
 Please don't post sign-in codes, students' full names or anything else private in an issue. Issues here are public.
